@@ -44,6 +44,7 @@ export function createCameraStory({ camera, controls, onScroll }) {
   // write forces a synchronous layout flush).
   let _docMax = 1; // max scroll Y
   let _tops = []; // beats[i].el.offsetTop
+  let _isMobile = window.innerWidth <= MOBILE_BREAKPOINT;
 
   function measure() {
     const vh = window.innerHeight || 1;
@@ -52,8 +53,8 @@ export function createCameraStory({ camera, controls, onScroll }) {
   }
 
   function relayout() {
-    const mobile = window.innerWidth <= MOBILE_BREAKPOINT;
-    state.robotBaseX = mobile ? 0 : ROBOT_BASE_X_DESKTOP;
+    _isMobile = window.innerWidth <= MOBILE_BREAKPOINT;
+    state.robotBaseX = _isMobile ? 0 : ROBOT_BASE_X_DESKTOP;
     recollectBeats();
     measure();
   }
@@ -118,7 +119,7 @@ export function createCameraStory({ camera, controls, onScroll }) {
       const pose = POSE_BY_ID.get(curBeat.el.id) || POSES[gazeIdx];
       if (pose) {
         state.activeBeatId = pose.id;
-        state.botVisible = pose.bot !== false;
+        state.botVisible = !_isMobile && pose.bot !== false;
       }
     }
   }
