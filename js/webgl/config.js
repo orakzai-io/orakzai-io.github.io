@@ -32,7 +32,7 @@ export const POSES = [
   { id: 'research', c: [-30, 66, 235], t: [2, 58, 0], bot: false },
   { id: 'projects', c: [-10, 76, 258], t: [2, 60, 0], bot: false },
   { id: 'education', c: [20, 70, 240], t: [-6, 56, 0], bot: false },
-  { id: 'contact', c: [110, 72, 250], t: [48, 60, 0], bot: true },
+  { id: 'contact', c: [120, 72, 250], t: [58, 60, 0], bot: true },
 ];
 
 // Which DOM element the robot looks at during each beat's scroll section.
