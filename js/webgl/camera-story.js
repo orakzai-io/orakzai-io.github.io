@@ -104,7 +104,7 @@ export function createCameraStory({ camera, controls, onScroll }) {
       if (y + vh * 0.5 >= _tops[s]) gi = s;
     }
     const lastBeat = beats[beats.length - 1];
-    if (lastBeat && lastBeat.el.getBoundingClientRect().top <= vh * 0.65) {
+    if (lastBeat && lastBeat.el.getBoundingClientRect().top <= vh * 0.85) {
       gi = beats.length - 1;
     }
     const gazeIdx = Math.max(0, Math.min(gi, beats.length - 1));
