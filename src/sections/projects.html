@@ -9,6 +9,51 @@
       <p class="bt-beat-txt">A few things worth showing twice.</p>
     </div>
     <div class="bt-proj-grid bt-reveal">
+      <!-- П.00 RESEARCH PREPRINT -->
+      <article class="bt-proj bt-reveal" style="grid-column: 1 / -1">
+        <div class="bt-proj-header">
+          <span class="bt-proj-mission">// RESEARCH PREPRINT: ZERO-VECTOR-RAG //</span>
+          <span class="bt-proj-status">[ZENODO DOI · DEC 2026]</span>
+        </div>
+        <div class="bt-proj-body">
+          <span class="bt-proj-idx">R.01</span>
+          <div>
+            <h3>WHEN VECTOR DATABASES ARE OVERKILL (EMPIRICAL RAG STUDY)</h3>
+            <p class="bt-beat-txt">
+              Benchmarked client-side Okapi BM25 against dense embeddings (all-MiniLM-L6-v2,
+              bge-small-en-v1.5), TF-IDF, and full-context prompting across 4 domains (400 test
+              queries, 1,600 judged LLM responses) and scale tests up to 2,000 chunks. Achieved
+              statistical parity in end-to-end answer accuracy (73.25% vs. 72.50%/72.75%, McNemar
+              p ≥ 0.143) while cutting LLM token cost 21.1× vs. full-context and running in 0.10 ms
+              in Chrome (171×–411× faster than in-browser ONNX).
+            </p>
+            <div class="bt-tags">
+              <span class="bt-tag">Okapi BM25</span>
+              <span class="bt-tag">RAG Evaluation</span>
+              <span class="bt-tag">LLM-as-a-Judge</span>
+              <span class="bt-tag">all-MiniLM-L6-v2</span>
+              <span class="bt-tag">bge-small-en-v1.5</span>
+              <span class="bt-tag">Chrome Benchmark</span>
+            </div>
+            <div class="bt-proj-cta">
+              <a
+                class="bt-btn bt-btn--ghost"
+                href="https://doi.org/10.5281/zenodo.25654239"
+                target="_blank"
+                rel="noopener"
+                >PAPER (DOI) ↗</a
+              >
+              <a
+                class="bt-btn bt-btn--ghost"
+                href="https://github.com/orakzai-io/zero-vector-rag"
+                target="_blank"
+                rel="noopener"
+                >CODE &amp; DATA ↗</a
+              >
+            </div>
+          </div>
+        </div>
+      </article>
       <!-- П.01 BOTRON -->
       <article class="bt-proj bt-reveal">
         <div class="bt-proj-thumb">
@@ -29,11 +74,11 @@
         <div class="bt-proj-body">
           <span class="bt-proj-idx">П.01</span>
           <div>
-            <h3>BOTRON (RAG CHATBOT & 3D WEB APP)</h3>
+            <h3>BOTRON (PRODUCTION RAG ASSISTANT)</h3>
             <p class="bt-beat-txt">
-              Interactive WebGL interface featuring 3D inverse-kinematics gaze tracking, paired with a
-              production RAG chatbot achieving 95%+ retrieval accuracy on a 100+ question evaluation set
-              with 3-model LLM failover. Reached 50,000+ LinkedIn impressions pre-launch.
+              Interactive WebGL interface paired with a production RAG assistant achieving 95%+
+              retrieval accuracy on a 100+ question evaluation set, similarity-floor hallucination
+              prevention, 3-model LLM failover, and real-time Supabase telemetry.
             </p>
             <div class="bt-tags">
               <span class="bt-tag">Three.js</span>

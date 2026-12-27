@@ -31,7 +31,6 @@ export const POSES = [
   { id: 'experience', c: [-40, 68, 230], t: [2, 60, 0], bot: false },
   { id: 'projects', c: [-10, 76, 258], t: [2, 60, 0], bot: false },
   { id: 'education', c: [20, 70, 240], t: [-6, 56, 0], bot: false },
-  { id: 'testimonials', c: [-30, 66, 235], t: [2, 58, 0], bot: false },
   { id: 'contact', c: [-10, 80, 258], t: [2, 60, 0], bot: true },
 ];
 
@@ -44,7 +43,6 @@ export const GAZE_TARGETS = {
   experience: '.bt-beat-copy',
   projects: '.bt-beat-copy',
   education: '.bt-beat-copy',
-  testimonials: '.bt-beat-copy',
   contact: '.bt-contact-stage',
 };
 

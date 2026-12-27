@@ -24,8 +24,8 @@ CHUNKS = [
         "content": (
             "Shahsawar Orakzai is an AI Engineer specializing in production RAG architectures, "
             "autonomous multi-agent systems (LangGraph/LangChain), and high-concurrency FastAPI backends. "
-            "He is a Computer Science undergraduate maintaining a perfect 4.0 CGPA at the University of Agriculture, Peshawar (UAP). "
-            "Currently working as an AI Engineer (Contract) via Freelancer (Feb 2026 – Present), delivering enterprise RAG assistants "
+            "He is a Computer Science undergraduate maintaining a 3.4 CGPA at the University of Agriculture, Peshawar (UAP) and an Active Member of the AMD AI Developer Program. "
+            "Currently working as an Independent AI Engineer (Contract / Consulting, Feb 2026 – Present), delivering enterprise RAG assistants "
             "and autonomous agentic workflows using LangChain, open-source LLMs, and function-calling architectures. "
             "Beyond software engineering, he competed for a decade as a National Swimmer winning 10+ medals "
             "(including Gold at National Junior Swimming Championships), and served as Data and Automation Engineer "
@@ -49,8 +49,8 @@ CHUNKS = [
             "Key Personal & Professional Traits of Shahsawar Orakzai:\n"
             "1. High Attention to Detail: Obsesses over architectural elegance, type safety, strict runtime schema "
             "validation via Pydantic, low-latency query response, and cryptographic precision (e.g. zero-knowledge AES-256-GCM in VaultGuard).\n"
-            "2. Fast Learner & Intellectual Curiosity: Maintains a perfect 4.0 CGPA at the University of Agriculture, Peshawar (UAP), "
-            "earned dual Harvard University credentials (CS50x & CS50P), and rapidly self-masters state-of-the-art AI tooling "
+            "2. Fast Learner & Intellectual Curiosity: Maintains a 3.4 CGPA at the University of Agriculture, Peshawar (UAP), "
+            "earned dual Harvard University credentials (CS50x & CS50P), is an Active Member of the AMD AI Developer Program, and rapidly self-masters state-of-the-art AI tooling "
             "(pgvector, FastEmbed, LangChain, LangGraph, Open-Source LLMs, n8n).\n"
             "3. Athletic Discipline & Execution Speed: Forged over a 10-year career as a competitive National Swimmer (10+ Medals, "
             "including Gold at National Junior Swimming Championships). Operates with elite stamina, laser focus, and composure under deadline pressure.\n"
@@ -67,7 +67,7 @@ CHUNKS = [
             "1. Bachelor of Science in Computer Science (BSCS):\n"
             "   - Institution: University of Agriculture, Peshawar (UAP), Pakistan\n"
             "   - Duration: Expected 2028\n"
-            "   - Academic Performance: Perfect 4.0 CGPA\n"
+            "   - Academic Performance: 3.4 CGPA\n"
             "   - Core Coursework: Programming Fundamentals, Data Structures & Algorithms (DSA), "
             "Object-Oriented Programming (OOP), Database Systems, System Design.\n"
             "2. Harvard University CS50x: Computer Science\n"
@@ -77,15 +77,30 @@ CHUNKS = [
             "3. Harvard University CS50P: Programming with Python\n"
             "   - Status: Verified Credential (Remote)\n"
             "   - Verification URL: https://certificates.cs50.io/9847b334-9e42-4281-a696-a6e5cc35b008.pdf\n"
-            "   - Focus: Advanced Python programming, OOP, functional paradigms, error handling, regex, and unit testing."
+            "   - Focus: Advanced Python programming, OOP, functional paradigms, error handling, regex, and unit testing.\n"
+            "4. AMD AI Developer Program:\n"
+            "   - Status: Active Member"
+        ),
+    },
+    {
+        "id": "research_zero_vector_rag",
+        "title": "Research Preprint — When Vector Databases Are Overkill (Zero-Vector RAG)",
+        "category": "research",
+        "content": (
+            "Research Preprint (Dec 2026): 'When Vector Databases Are Overkill: An Empirical Study of Zero-Vector Client-Side Retrieval for Small Web Knowledge Bases'\n"
+            "• Author: Shahsawar Orakzai\n"
+            "• Zenodo DOI: https://doi.org/10.5281/zenodo.25654239\n"
+            "• Code & Datasets: https://github.com/orakzai-io/zero-vector-rag\n"
+            "• Scope: Benchmarked client-side Okapi BM25 against dense embeddings (all-MiniLM-L6-v2, BAAI/bge-small-en-v1.5), raw TF-IDF, and full-context prompting across 4 domains (SciFact, NFCorpus, FiQA, htmx.org; 400 locked test queries, 1,600 judged LLM responses) and scale tests up to 2,000 chunks.\n"
+            "• Key Findings: BM25 achieved statistical parity in end-to-end answer accuracy (73.25% vs. 72.50% MiniLM and 72.75% BGE-small, McNemar p >= 0.143), cut LLM token cost by 21.1x compared to full-context prompting, and ran in 0.10 ms median latency in Chrome (171x-411x faster than in-browser ONNX Transformers.js, eliminating the ~23 MB download and 48-83 s cold start)."
         ),
     },
     {
         "id": "experience_freelance",
-        "title": "Work Experience — AI Engineer (Contract)",
+        "title": "Work Experience — Independent AI Engineer (Contract / Consulting)",
         "category": "experience",
         "content": (
-            "Role: AI Engineer (Contract / Freelancer / Remote)\n"
+            "Role: Independent AI Engineer (Contract / Consulting / Remote)\n"
             "Timeline: Feb 2026 – Present\n"
             "Key Deliverables & Engineering Metrics:\n"
             "• Delivered enterprise RAG assistants and document retrieval systems for business clients with FastAPI/pgvector backends "
