@@ -71,40 +71,6 @@
   }
 }
 
-/* ============================================================
-   MOBILE READABILITY OVER THE 3D BOT
-   The bot renders only on the hero / about / contact beats (POSES in
-   js/webgl/config.js) and re-centres to x=0 <= 900px, so on phones it sits
-   directly behind the bare copy. stage.js stamps body[data-bot-visible] as
-   '1'/'0' per beat (only on change, so no DOM churn). While the bot is on
-   screen the copy gains a dark separation halo + a faint cyan bloom, so the
-   shiny silver mech cannot swallow the letterforms.
-   No backdrop-filter: it is banned in this project (README) for perf over the
-   animating canvas. text-shadow is a static paint, not a per-frame re-blur.
-   ============================================================ */
-@media (max-width: 900px) {
-  :is(.bt-copy, .bt-beat-copy)
-    > :is(.bt-eyebrow, .bt-role, .bt-desc, .bt-scrollcue, .bt-kicker, .bt-beat-txt) {
-    transition:
-      color 0.5s var(--ease),
-      text-shadow 0.5s var(--ease);
-  }
-
-  body[data-bot-visible='1'] :is(.bt-copy, .bt-beat-copy) > :is(.bt-desc, .bt-beat-txt, .bt-role) {
-    color: var(--silver-2);
-    text-shadow:
-      0 1px 4px rgba(0, 0, 0, 0.9),
-      0 0 10px rgba(0, 0, 0, 0.75);
-  }
-
-  body[data-bot-visible='1']
-    :is(.bt-copy, .bt-beat-copy)
-    > :is(.bt-eyebrow, .bt-kicker, .bt-scrollcue) {
-    color: var(--silver-3);
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
-  }
-}
-
 /* custom cursor — active only on precise pointers; native cursor hidden */
 @media (hover: hover) and (pointer: fine) {
   html.bt-cursor-on,
