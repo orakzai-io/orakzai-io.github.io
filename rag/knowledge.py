@@ -24,7 +24,7 @@ CHUNKS = [
         "content": (
             "Shahsawar Orakzai is an AI Engineer specializing in production RAG architectures, "
             "autonomous multi-agent systems (LangGraph/LangChain), and high-concurrency FastAPI backends. "
-            "He is a Computer Science undergraduate maintaining a 3.4 CGPA at the University of Agriculture, Peshawar (UAP) and an Active Member of the AMD AI Developer Program. "
+            "He is a Computer Science undergraduate maintaining a 3.4 CGPA (Top 10 in cohort across the first 4 semesters) at the University of Agriculture, Peshawar (UAP) and an Active Member of the AMD AI Developer Program. "
             "Currently working as an Independent AI Engineer (Contract / Consulting, Feb 2026 – Present), delivering enterprise RAG assistants "
             "and autonomous agentic workflows using LangChain, open-source LLMs, and function-calling architectures. "
             "Beyond software engineering, he competed for a decade as a National Swimmer winning 10+ medals "
@@ -67,7 +67,7 @@ CHUNKS = [
             "1. Bachelor of Science in Computer Science (BSCS):\n"
             "   - Institution: University of Agriculture, Peshawar (UAP), Pakistan\n"
             "   - Duration: Expected 2028\n"
-            "   - Academic Performance: 3.4 CGPA\n"
+            "   - Academic Performance: 3.4 CGPA (Top 10 in cohort across the first 4 semesters)\n"
             "   - Core Coursework: Programming Fundamentals, Data Structures & Algorithms (DSA), "
             "Object-Oriented Programming (OOP), Database Systems, System Design.\n"
             "2. Harvard University CS50x: Computer Science\n"
@@ -103,8 +103,8 @@ CHUNKS = [
             "Role: Independent AI Engineer (Contract / Consulting / Remote)\n"
             "Timeline: Feb 2026 – Present\n"
             "Key Deliverables & Engineering Metrics:\n"
-            "• Delivered enterprise RAG assistants and document retrieval systems for business clients with FastAPI/pgvector backends "
-            "and responsive TypeScript frontends, cutting manual inquiry response times by ~65%.\n"
+            "• Delivered enterprise RAG assistants and document retrieval systems for business clients with FastAPI and pgvector backends, "
+            "cutting manual inquiry response times by ~65%.\n"
             "• Orchestrated autonomous agentic workflows using LangChain, open-source LLMs, and function-calling architectures with persistent memory "
             "and external tool integration, eliminating manual intervention across multi-step operational processes for multiple clients.\n"
             "• Architected scalable FastAPI backends, vector databases (pgvector), and modern TypeScript user interfaces."
@@ -146,7 +146,7 @@ CHUNKS = [
         "title": "Project Deep-Dive — REDNOTE (Enterprise Vector RAG System)",
         "category": "projects",
         "content": (
-            "REDNOTE — Flagship Full-Stack RAG Document Assistant (June 2026):\n"
+            "REDNOTE — Production RAG Document Retrieval Assistant (June 2026):\n"
             "• Core Problem: Enterprise document search over dense PDFs is traditionally slow, hallucinatory, and non-contextual.\n"
             "• Architecture & Tech Stack: Python, FastAPI, pgvector, Neon PostgreSQL, TypeScript, Docker, GitHub Actions CI/CD.\n"
             "• Performance Metric: Achieved sub-250ms query response times across 10,000+ indexed chunks using pgvector semantic indexing.\n"

@@ -27,9 +27,9 @@ export const BOOT_FONTS_TIMEOUT_MS = 600;
 export const POSES = [
   { id: 'hero', c: [100, 60, 250], t: [-6, 64, 0], bot: true },
   { id: 'about', c: [-76, 50, 22], t: [-6, 64, 0], bot: true },
-  { id: 'research', c: [-30, 66, 235], t: [2, 58, 0], bot: false },
   { id: 'skills', c: [-50, 62, 206], t: [2, 52, 100], bot: false },
   { id: 'experience', c: [-40, 68, 230], t: [2, 60, 0], bot: false },
+  { id: 'research', c: [-30, 66, 235], t: [2, 58, 0], bot: false },
   { id: 'projects', c: [-10, 76, 258], t: [2, 60, 0], bot: false },
   { id: 'education', c: [20, 70, 240], t: [-6, 56, 0], bot: false },
   { id: 'contact', c: [-10, 80, 258], t: [2, 60, 0], bot: true },
@@ -40,9 +40,9 @@ export const POSES = [
 export const GAZE_TARGETS = {
   hero: null,
   about: '.bt-beat-copy',
-  research: '.bt-beat-copy',
   skills: '#skills-globe-container',
   experience: '.bt-beat-copy',
+  research: '.bt-beat-copy',
   projects: '.bt-beat-copy',
   education: '.bt-beat-copy',
   contact: '.bt-contact-stage',

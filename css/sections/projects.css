@@ -141,3 +141,41 @@
 .bt-proj .bt-tags {
   margin-top: 0.6rem;
 }
+
+/* Research Preprint standalone card */
+.bt-proj--research {
+  background: rgba(255, 255, 255, 0.015);
+  border-color: rgba(0, 240, 255, 0.22);
+}
+.bt-proj--research .bt-beat-txt {
+  max-width: none;
+  margin-bottom: 1.1rem;
+}
+.bt-research-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.1rem;
+}
+.bt-research-metric {
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: rgba(0, 240, 255, 0.03);
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.bt-research-val {
+  font-family: var(--font-disp);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--cyan);
+  line-height: 1.2;
+}
+.bt-research-lbl {
+  font-family: var(--font-ui);
+  font-size: 0.62rem;
+  letter-spacing: 0.06em;
+  color: var(--silver-3);
+}
