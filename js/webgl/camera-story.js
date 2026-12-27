@@ -97,12 +97,13 @@ export function createCameraStory({ camera, controls, onScroll }) {
     state.beatAlpha = r;
     controls.update();
 
-    // Gaze activates when a beat's top is ~40% up the viewport — the bot starts
+    // Gaze activates when a beat's top is ~50% up the viewport — the bot starts
     // looking at the card as soon as it appears, not late.
     let gi = 0;
     for (let s = 0; s < beats.length; s++) {
-      if (y + vh * 0.4 >= _tops[s]) gi = s;
+      if (y + vh * 0.5 >= _tops[s]) gi = s;
     }
+    if (y >= _docMax - 40) gi = beats.length - 1;
     const gazeIdx = Math.max(0, Math.min(gi, beats.length - 1));
     state.gazeBeatIndex = gazeIdx;
 
