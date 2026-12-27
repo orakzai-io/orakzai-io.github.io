@@ -1,0 +1,66 @@
+<!-- Research & Publications Section -->
+<section class="bt-beat bt-beat--dashboard" id="research">
+  <div class="bt-beat-grid">
+    <div class="bt-beat-copy bt-reveal">
+      <p class="bt-kicker">02 // RESEARCH &amp; PUBLICATIONS</p>
+      <h2 class="bt-beat-title" data-text="EMPIRICAL RESEARCH">
+        EMPIRICAL <span class="bt-beat-accent">RESEARCH</span>
+      </h2>
+      <p class="bt-beat-txt">
+        Preprints, controlled benchmarks, and empirical studies on retrieval systems and LLM
+        economics.
+      </p>
+    </div>
+    <div class="bt-reveal">
+      <article class="bt-proj bt-reveal">
+        <div class="bt-proj-header">
+          <span class="bt-proj-mission">// PREPRINT: ZERO-VECTOR-RAG //</span>
+          <span class="bt-proj-status">[ZENODO DOI · DEC 2026]</span>
+        </div>
+        <div class="bt-proj-body">
+          <span class="bt-proj-idx">R.01</span>
+          <div>
+            <h3>
+              WHEN VECTOR DATABASES ARE OVERKILL: AN EMPIRICAL STUDY OF ZERO-VECTOR CLIENT-SIDE
+              RETRIEVAL FOR SMALL WEB KNOWLEDGE BASES
+            </h3>
+            <p class="bt-beat-txt">
+              Benchmarked client-side Okapi BM25 against dense embeddings (all-MiniLM-L6-v2,
+              bge-small-en-v1.5), TF-IDF, and full-context prompting across 4 domains (400 locked
+              test queries, 1,600 judged LLM responses) and scale tests up to 2,000 chunks.
+              Achieved statistical parity in end-to-end answer accuracy (73.25% vs. 72.50% / 72.75%,
+              McNemar p ≥ 0.143) while cutting LLM token cost 21.1× vs. full-context and running in
+              0.10 ms median latency in Chrome (171×–411× faster than in-browser ONNX, eliminating
+              ~23 MB model downloads and 48–83 s cold starts).
+            </p>
+            <div class="bt-tags">
+              <span class="bt-tag">Okapi BM25</span>
+              <span class="bt-tag">RAG Evaluation</span>
+              <span class="bt-tag">LLM-as-a-Judge</span>
+              <span class="bt-tag">all-MiniLM-L6-v2</span>
+              <span class="bt-tag">bge-small-en-v1.5</span>
+              <span class="bt-tag">McNemar Test</span>
+              <span class="bt-tag">Chrome Benchmark</span>
+            </div>
+            <div class="bt-proj-cta">
+              <a
+                class="bt-btn bt-btn--ghost"
+                href="https://doi.org/10.5281/zenodo.25654239"
+                target="_blank"
+                rel="noopener"
+                >PAPER (DOI) ↗</a
+              >
+              <a
+                class="bt-btn bt-btn--ghost"
+                href="https://github.com/orakzai-io/zero-vector-rag"
+                target="_blank"
+                rel="noopener"
+                >CODE &amp; DATASETS ↗</a
+              >
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
