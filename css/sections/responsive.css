@@ -3,25 +3,7 @@
    manifest. Do not reorder imports in theme.css: order is load-bearing. */
 
 /* ---------- responsive ---------- */
-.bt-about-avatar {
-  display: none;
-}
-
 @media (max-width: 900px) {
-  .bt-about-avatar {
-    display: block;
-    margin: 1rem 0 1.25rem;
-  }
-  .bt-about-avatar img {
-    width: 108px;
-    height: 108px;
-    object-fit: cover;
-    object-position: top center;
-    border-radius: 14px;
-    border: 1px solid var(--cyan-dim);
-    box-shadow: 0 0 20px rgba(0, 240, 255, 0.12);
-    display: block;
-  }
   .bt-hero-grid,
   .bt-beat-grid {
     grid-template-columns: 1fr;
